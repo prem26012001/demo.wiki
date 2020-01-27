@@ -2,25 +2,17 @@
 
 Need Statement:A house owner appoints labourers to apply the compost to pots. He wants to reduce the cost of wages for labourers , so he wishes to go for a compost mixing and dispensing machine
 
-### 1.1 Questions and Answers
-Question|Answer|Objective/Function/Constraints
---------|------|----------------------------
-1.Should the machine be automatic or manual|Semi-automatic|Objective
-2.The machine should be fixed or portable|fixed|Objective
-3.Weight of the machine|Min 5kg|Constraints
-4.Budget of machine|4k|Constraints
-5.Efficiency of machine|2 plants per minute|Function
-6.What are additional features|Sensing the pot and dispensing the compost and mixing |function
-7.Quantity of dispensing compost|20-30 seconds and 50 grams|
-8.Size of the machine|1 cubic metre|Constraints
-9.Storage capacity of the container|5 litres|Constraints
-10.Type of the compost|Dry|objective
-11.Can machine designed be used for fertilizer as well as compost|Yes , both|Function
-12.Should the machine be user friendly|Yes|Objective
-13.Where machine will be placed |Outdoor|Objective
-14.Do you want battery backup|Not required
-15.Do you want watering facility|No
-16.Do you want solar backup|No|
+
+
+**1.2 BASIC SURVEY AND REQUIREMENTS**
+
+OBSERVATION FROM SURVEYS|REQUIREMENTS
+------------------------|------------
+1.Weight of machine|it should not be portable,light weight and semi automatic
+2.Cost|machine should be built within 4 thousand
+3.No. of pots it should dispense per minute|the machine should dispense compost  2 pots per minute
+4.Material to be used|the parts used should be non corrosive and non-toxic
+5.The machine should operate for?|the machine should operate for 3 hours continuously
 
 
 **1.3 IDENTIFYING CLIENT'S OBJECTIVES**
